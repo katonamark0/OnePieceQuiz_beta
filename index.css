@@ -25,13 +25,22 @@ form{
     box-shadow: 0 0px 20px rgba(0,0,0,0.5);
 }
 
+img{
+    display: block;
+    margin: 15px auto;
+    max-width: 50%;
+    border-radius: 10px;
+    float: left;
+    user-select: none;;
+}
+
 h3{
     color: #38bdf8;
     margin-top: 25px;
 }
 
 input[type="text"]{
-    width: 100%;
+    width: 50%;
     padding: 8px;
     margin-top: 5px;
     border-radius: 8px;
@@ -39,10 +48,15 @@ input[type="text"]{
     outline: none;
 }
 
+input[type="text"]::placeholder{
+    color: #7c1313;
+}
+
 input[type="radio"], input[type="checkbox"]{
     margin-right: 8px;
     margin-top: 5px;
 }
+
 
 button{
     display: block;

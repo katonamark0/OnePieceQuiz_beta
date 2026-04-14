@@ -160,15 +160,25 @@ function checkQuiz() {
     }
     //#endregion
 
+    //#region 14. kerdes
+    let tizennegyedik = document.getElementById("bigmom").value.toLowerCase();
+    if(tizennegyedik.includes("big mom") || tizennegyedik.includes("bigmom") || tizennegyedik.includes("charlotte linlin")){
+        score++;
+        visszajelzes("visszajelzes14", true, "Big Mom / Charlotte Linlin");
+    } else {
+        visszajelzes("visszajelzes14", false, "Big Mom / Charlotte Linlin");
+    } 
+
+
     //#region eredmeny kiiras
     let eredmenyElem = document.getElementById("eredmeny");
     eredmenyElem.style.display = "block";
     eredmenyElem.style.opacity = "1";
     
     
-    document.getElementById("eredmeny").textContent = score + "/13";    
+    document.getElementById("eredmeny").textContent = score + "/14";    
 
-    if (score === 13) {
+    if (score === 14) {
         setTimeout(() => {
     window.location.href = "absoluteOP.html";
     }, 7000);
