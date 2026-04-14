@@ -168,6 +168,7 @@ function checkQuiz() {
     } else {
         visszajelzes("visszajelzes14", false, "Big Mom / Charlotte Linlin");
     } 
+    //#endregion
 
 
     //#region eredmeny kiiras
